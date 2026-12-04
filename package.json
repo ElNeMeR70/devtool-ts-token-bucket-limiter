@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-token-bucket-limiter",
+  "version": "1.0.0",
+  "description": "In-Memory Token Bucket & Sliding Window Rate Limiter",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-token-bucket-limiter": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-token-bucket-limiter"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
